@@ -1,0 +1,22 @@
+# Naira - Community
+
+[![REUSE status](https://api.reuse.software/badge/github.com/project-naira/community)](https://api.reuse.software/info/github.com/project-naira/community)
+
+## Description
+
+Welcome to the Naira community page!
+
+If you are looking for information on how to join us, you are in the right place. Read on to find out how you can get involved, contribute to Naira code and documentation, and stay in touch with the latest Naira news. Let's get started!
+
+## Security / Disclosure
+If you find any bug that may be a security problem, please follow our instructions at [in our security policy](SECURITY.md) on how to report it. Please do not create GitHub issues for security-related doubts or problems.
+
+## Contributing
+
+Please refer to the [CONTRIBUTING.md](CONTRIBUTING.md) file in this repository for instructions on how to contribute to PlatformMesh.
+
+## Code of Conduct
+
+Please refer to our [Code of Conduct](https://github.com/project-naira/.github/blob/main/CODE_OF_CONDUCT.md) for information on the expected conduct for contributing to Naira.
+
+<p align="center"><img alt="Bundesministerium für Wirtschaft und Energie (BMWE)-EU funding logo" src="https://apeirora.eu/assets/img/BMWK-EU.png" width="400"/></p>
